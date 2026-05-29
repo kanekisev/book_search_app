@@ -1,0 +1,25 @@
+name: book_search_app
+description: Поиск книг с использованием Google Books API
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  cached_network_image: ^3.3.0
+  flutter_rating_bar: ^4.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  cors_enabler: ^0.9.1+2
+
+flutter:
+  uses-material-design: true
